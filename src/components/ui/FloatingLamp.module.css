@@ -1,0 +1,191 @@
+.container {
+  position: absolute;
+  left: 64px;
+  top: 24px;
+  z-index: 40;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 76px;
+}
+
+.lampButton {
+  width: 76px;
+  height: 100px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lampSvg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+
+  filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.22));
+
+  transition: filter 350ms ease;
+}
+
+.active .lampSvg,
+.lampButton:hover .lampSvg {
+  filter:
+    drop-shadow(0 0 11px rgba(255, 213, 132, 0.4))
+    drop-shadow(0 5px 8px rgba(0, 0, 0, 0.22));
+}
+
+.lightBeam {
+  opacity: 0;
+  transition: opacity 400ms ease;
+  pointer-events: none;
+}
+
+.active .lightBeam {
+  opacity: 1;
+}
+
+/* Name and email reveal area */
+
+.identity {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 76px;
+  margin-top: 3px;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+
+  transition:
+    opacity 350ms ease,
+    transform 350ms ease,
+    visibility 350ms ease;
+}
+
+.identityVisible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.identityButton {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+
+  width: max-content;
+  min-height: 22px;
+  padding: 2px 0;
+
+  border: none;
+  background: transparent;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 1.15px;
+
+  color: #303030;
+  white-space: nowrap;
+
+  cursor: pointer;
+}
+
+.name,
+.email {
+  grid-area: 1 / 1;
+  transition:
+    opacity 300ms ease,
+    transform 300ms ease;
+}
+
+.name {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hiddenText {
+  opacity: 0;
+  transform: translateY(-5px);
+}
+
+.email {
+  opacity: 0;
+  transform: translateY(5px);
+
+  font-size: 10px;
+  letter-spacing: 0.15px;
+  pointer-events: none;
+}
+
+.emailVisible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Keyboard accessibility */
+
+.lampButton:focus-visible,
+.identityButton:focus-visible {
+  outline: 1px solid #777777;
+  outline-offset: 5px;
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .container {
+    left: 48px;
+    top: 18px;
+    width: 60px;
+  }
+
+  .lampButton {
+    width: 60px;
+    height: 82px;
+  }
+
+  .identity {
+    width: 60px;
+  }
+
+  .identityButton {
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+
+  .email {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .lampButton,
+  .lampSvg,
+  .lightBeam,
+  .identity,
+  .name,
+  .email {
+    animation: none !important;
+    transition: none !important;
+  }
+}

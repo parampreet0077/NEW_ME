@@ -1,0 +1,74 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Canvas -->
+  <rect width="1200" height="750" rx="24" fill="#FFFFFF"/>
+  <rect x="1.5" y="1.5" width="1197" height="747" rx="22.5" stroke="#E5E7EB" stroke-width="3"/>
+  <rect x="24" y="24" width="1152" height="702" rx="16" fill="#FAFAFA" stroke="#F3F4F6" stroke-width="2"/>
+
+  <!-- Top Decorative Bar -->
+  <rect x="60" y="60" width="1080" height="1" fill="#E5E7EB"/>
+
+  <!-- Issuer & Provider Tag with Authentic Python Blue & Yellow Logo -->
+  <g transform="translate(60, 86)">
+    <!-- Official Python Logo (Interlocking Blue & Yellow Snakes) -->
+    <g transform="scale(0.35)">
+      <!-- Blue Snake (Top Left) -->
+      <path fill="#3776AB" d="M54.5 5C29.6 5 31.1 15.8 31.1 15.8l.03 11.2h23.7v3.4H21.2S5 28.5 5 53.4c0 24.8 14.2 23.9 14.2 23.9h8.5v-12s-.5-14.2 13.9-14.2h23.8s13.3.2 13.3-13V18.3S81.9 5 54.5 5zm-13 7.8c2.6 0 4.8 2.1 4.8 4.8s-2.1 4.8-4.8 4.8-4.8-2.1-4.8-4.8 2.1-4.8 4.8-4.8z"/>
+      <!-- Yellow Snake (Bottom Right) -->
+      <path fill="#FFD43B" d="M55.5 105c24.9 0 23.4-10.8 23.4-10.8l-.03-11.2H55.2v-3.4h33.6S105 81.5 105 56.6c0-24.8-14.2-23.9-14.2-23.9h-8.5v12s.5 14.2-13.9 14.2H44.6s-13.3-.2-13.3 13v19.8S28.1 105 55.5 105zm13-7.8c-2.6 0-4.8-2.1-4.8-4.8s2.1-4.8 4.8-4.8 4.8 2.1 4.8 4.8-2.1 4.8-4.8 4.8z"/>
+    </g>
+    <text x="50" y="25" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2em">PYTHON · COURSERA</text>
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(850, 88)">
+    <rect width="290" height="34" rx="17" fill="#F0F7FD" stroke="#BAE0FD" stroke-width="1.5"/>
+    <circle cx="18" cy="17" r="4.5" fill="#306998"/>
+    <text x="32" y="21" fill="#1E415E" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="0.1em">CURRICULUM COMPLETED</text>
+  </g>
+
+  <!-- Main Course Presentation -->
+  <g transform="translate(60, 220)">
+    <text x="0" y="30" fill="#6B7280" font-family="monospace" font-size="14" font-weight="600" letter-spacing="0.25em">COURSE REFERENCE ASSET</text>
+    <text x="0" y="110" fill="#111111" font-family="'Times New Roman', Georgia, serif" font-size="56" font-weight="300" letter-spacing="0.05em">Programming in Python</text>
+    <text x="0" y="160" fill="#4B5563" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="400">Core Syntax, Control Flow, Data Structures &amp; Functional Programming</text>
+  </g>
+
+  <!-- Course Curriculum Breakdown -->
+  <g transform="translate(60, 440)">
+    <rect width="1080" height="150" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+
+    <!-- Module 1 -->
+    <g transform="translate(40, 35)">
+      <text x="0" y="15" fill="#306998" font-family="monospace" font-size="11" font-weight="700" letter-spacing="0.15em">CORE FOCUS 01</text>
+      <text x="0" y="45" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Language Foundations</text>
+      <text x="0" y="70" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="13">Variables, types, operators, and control flow</text>
+    </g>
+
+    <!-- Vertical separator -->
+    <line x1="380" y1="25" x2="380" y2="125" stroke="#F3F4F6" stroke-width="2"/>
+
+    <!-- Module 2 -->
+    <g transform="translate(420, 35)">
+      <text x="0" y="15" fill="#B48200" font-family="monospace" font-size="11" font-weight="700" letter-spacing="0.15em">CORE FOCUS 02</text>
+      <text x="0" y="45" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Data Structures</text>
+      <text x="0" y="70" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="13">Lists, tuples, dictionaries, sets, and strings</text>
+    </g>
+
+    <!-- Vertical separator -->
+    <line x1="740" y1="25" x2="740" y2="125" stroke="#F3F4F6" stroke-width="2"/>
+
+    <!-- Module 3 -->
+    <g transform="translate(780, 35)">
+      <text x="0" y="15" fill="#306998" font-family="monospace" font-size="11" font-weight="700" letter-spacing="0.15em">CORE FOCUS 03</text>
+      <text x="0" y="45" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Functional Programming</text>
+      <text x="0" y="70" fill="#6B7280" font-family="system-ui, -apple-system, sans-serif" font-size="13">Modular functions, file I/O, and exception handling</text>
+    </g>
+  </g>
+
+  <!-- Bottom Notice -->
+  <g transform="translate(60, 660)">
+    <text x="0" y="0" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="12">
+      Official certificate document pending release. Course reference metadata extracted from verified Coursera enrollment.
+    </text>
+  </g>
+</svg>

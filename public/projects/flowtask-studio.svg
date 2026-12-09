@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="glow" cx="80%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0B131E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="rgba(255,255,255,0.08)"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="#0B131E"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+  <circle cx="92" cy="104" r="6" fill="#0EA5E9"/>
+  <text x="112" y="110" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="3" fill="#0EA5E9">PROJECT 12 · PRODUCTIVITY WORKSPACE</text>
+  <text x="80" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="-1">FlowTask Studio</text>
+  <text x="80" y="355" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#94A3B8">Kanban & Table Views · Real-Time Session Sync</text>
+  <line x1="80" y1="435" x2="1120" y2="435" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <g transform="translate(80, 500)">
+      <rect width="190" height="42" rx="21" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      <text x="95" y="26" font-family="monospace" font-size="14" fill="#E2E8F0" text-anchor="middle">React</text>
+    </g><g transform="translate(290, 500)">
+      <rect width="190" height="42" rx="21" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      <text x="95" y="26" font-family="monospace" font-size="14" fill="#E2E8F0" text-anchor="middle">Tailwind CSS</text>
+    </g><g transform="translate(500, 500)">
+      <rect width="190" height="42" rx="21" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      <text x="95" y="26" font-family="monospace" font-size="14" fill="#E2E8F0" text-anchor="middle">MongoDB</text>
+    </g><g transform="translate(710, 500)">
+      <rect width="190" height="42" rx="21" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      <text x="95" y="26" font-family="monospace" font-size="14" fill="#E2E8F0" text-anchor="middle">Socket.IO</text>
+    </g>
+</svg>
