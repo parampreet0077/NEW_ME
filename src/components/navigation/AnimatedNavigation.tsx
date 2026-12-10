@@ -17,7 +17,8 @@ const NAV_ITEMS: readonly NavItem[] = [
   { id: '03', name: 'SKILLS', href: '/#skills-section', sectionId: 'skills-section' },
   { id: '04', name: 'CERTIFICATES', href: '/#certificates', sectionId: 'certificates' },
   { id: '05', name: 'FREELANCE', href: '/freelance', sectionId: 'freelance' },
-  { id: '06', name: 'CONTACT', href: '/#footer', sectionId: 'footer' },
+  { id: '06', name: 'GRAPHICS', href: '/graphics' },
+  { id: '07', name: 'CONTACT', href: '/#footer', sectionId: 'footer' },
 ];
 
 export default function AnimatedNavigation() {
@@ -97,6 +98,7 @@ export default function AnimatedNavigation() {
     if (item.href === '/projects' && pathname.startsWith('/projects')) return true;
     if (item.href === '/#certificates' && pathname.startsWith('/certificates')) return true;
     if (item.href === '/freelance' && pathname.startsWith('/freelance')) return true;
+    if (item.href === '/graphics' && pathname.startsWith('/graphics')) return true;
     if (item.href === '/#footer' && pathname === '/contact') return true;
     return false;
   };
@@ -387,19 +389,19 @@ export default function AnimatedNavigation() {
           padding: 0;
           display: flex;
           flex-direction: column;
-          gap: 16px;
+          gap: 12px;
           flex-shrink: 0;
         }
 
         @media (min-width: 640px) {
           .nav-list {
-            gap: 20px;
+            gap: 16px;
           }
         }
 
         @media (min-width: 1024px) {
           .nav-list {
-            gap: 24px;
+            gap: 18px;
             width: 48%;
           }
         }
@@ -460,13 +462,29 @@ export default function AnimatedNavigation() {
             opacity 400ms ease 540ms;
         }
 
+        .menu-open .nav-item--7 {
+          transform: translateX(0);
+          opacity: 1;
+          transition:
+            transform 400ms cubic-bezier(0.5, 0, 0.5, 1) 600ms,
+            opacity 400ms ease 600ms;
+        }
+
         /* Reverse staggered exit */
-        .menu-closed .nav-item--6 {
+        .menu-closed .nav-item--7 {
           transform: translateX(-40px);
           opacity: 0;
           transition:
             transform 300ms cubic-bezier(0.5, 0, 0.5, 1) 0ms,
             opacity 250ms ease 0ms;
+        }
+
+        .menu-closed .nav-item--6 {
+          transform: translateX(-40px);
+          opacity: 0;
+          transition:
+            transform 300ms cubic-bezier(0.5, 0, 0.5, 1) 25ms,
+            opacity 250ms ease 25ms;
         }
 
         .menu-closed .nav-item--5 {
@@ -518,7 +536,7 @@ export default function AnimatedNavigation() {
           padding: 4px 0;
           margin: 0;
           font-family: var(--font-sans-inter), -apple-system, BlinkMacSystemFont, sans-serif;
-          font-size: 28px;
+          font-size: 25px;
           font-weight: 600;
           letter-spacing: -0.02em;
           color: #777777;
@@ -531,19 +549,19 @@ export default function AnimatedNavigation() {
 
         @media (min-width: 640px) {
           .nav-link {
-            font-size: 38px;
+            font-size: 34px;
           }
         }
 
         @media (min-width: 1024px) {
           .nav-link {
-            font-size: 48px;
+            font-size: 42px;
           }
         }
 
         @media (min-width: 1280px) {
           .nav-link {
-            font-size: 54px;
+            font-size: 48px;
           }
         }
 
