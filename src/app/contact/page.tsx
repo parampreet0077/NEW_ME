@@ -30,8 +30,8 @@ export default function ContactPage() {
 
       {/* Contact Cards */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-slate-200/80 bg-white p-8 md:p-10 shadow-sm space-y-8">
-          <div className="flex items-center justify-between pb-6 border-b border-slate-100">
+        <div className="rounded-2xl border border-slate-200/80 bg-white p-5 sm:p-8 md:p-10 shadow-sm space-y-8">
+          <div className="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-slate-100">
             <div>
               <h2 className="text-xl font-bold text-slate-900 tracking-tight">
                 Connect Directly
@@ -62,9 +62,10 @@ export default function ContactPage() {
                   isExternal
                   variant="outline"
                   size="sm"
+                  className="max-w-full"
                 >
-                  <span>{profileData.email}</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 ml-1" />
+                  <span className="truncate">{profileData.email}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 ml-1 shrink-0" />
                 </Button>
               </div>
             </div>

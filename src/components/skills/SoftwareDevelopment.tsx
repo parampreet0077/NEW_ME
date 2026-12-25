@@ -69,10 +69,12 @@ export default function SoftwareDevelopment() {
       const w = stageRef.current.offsetWidth;
       const h = stageRef.current.offsetHeight;
       let scale = 1;
-      if (w < 380) {
-        scale = 0.72;
+      if (w < 330) {
+        scale = 0.56;
+      } else if (w < 390) {
+        scale = 0.64;
       } else if (w < 480) {
-        scale = 0.8;
+        scale = 0.76;
       } else if (w < 580) {
         scale = 0.9;
       }
@@ -902,6 +904,32 @@ export default function SoftwareDevelopment() {
           }
         }
 
+        @media (max-width: 420px) {
+          .core-hub {
+            width: 50px;
+            height: 50px;
+          }
+
+          .core-hub span {
+            font-size: 7.5px;
+          }
+
+          .core-hub strong {
+            font-size: 11px;
+          }
+
+          .pipeline-panel,
+          .capability-panel {
+            height: auto;
+            min-height: 110px;
+            gap: 8px;
+          }
+
+          .pipeline-steps {
+            grid-template-columns: 1fr;
+          }
+        }
+
         @media (max-width: 600px) {
           .software-section {
             padding: 24px 0 32px;
@@ -957,6 +985,32 @@ export default function SoftwareDevelopment() {
 
           .bento-grid {
             height: auto;
+          }
+        }
+
+        @media (max-width: 420px) {
+          .core-hub {
+            width: 50px;
+            height: 50px;
+          }
+
+          .core-hub span {
+            font-size: 7.5px;
+          }
+
+          .core-hub strong {
+            font-size: 11px;
+          }
+
+          .pipeline-panel,
+          .capability-panel {
+            height: auto;
+            min-height: 110px;
+            gap: 8px;
+          }
+
+          .pipeline-steps {
+            grid-template-columns: 1fr;
           }
         }
 

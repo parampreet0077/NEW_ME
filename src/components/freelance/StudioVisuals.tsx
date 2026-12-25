@@ -6,7 +6,7 @@ import type { ServiceSlug } from '@/data/freelance';
 export function HeroStudioVisual() {
   return (
     <div
-      className="relative w-full aspect-[4/3] sm:aspect-[5/4] rounded-3xl overflow-hidden border border-[#202033]/10 bg-[#171A2B] p-6 sm:p-8 flex items-center justify-center shadow-[0_30px_70px_-20px_rgba(23,26,43,0.28)]"
+      className="relative w-full min-h-[300px] sm:aspect-[5/4] rounded-3xl overflow-hidden border border-[#202033]/10 bg-[#171A2B] p-5 sm:p-8 flex items-center justify-center shadow-[0_30px_70px_-20px_rgba(23,26,43,0.28)]"
       aria-hidden="true"
     >
       {/* Fine Technical Grid */}

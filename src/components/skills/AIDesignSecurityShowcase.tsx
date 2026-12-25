@@ -149,9 +149,10 @@ export default function AIDesignSecurityShowcase() {
   const updateIndicator = useCallback((key: DisciplineKey) => {
     const el = tabRefs.current[key];
     if (!el) return;
+    const xOffset = typeof window !== 'undefined' && window.innerWidth < 640 ? 0 : 6;
     setIndicatorStyle({
       height: el.offsetHeight,
-      transform: `translate3d(6px, ${el.offsetTop}px, 0)`,
+      transform: `translate3d(${xOffset}px, ${el.offsetTop}px, 0)`,
       opacity: 1,
     });
   }, []);
@@ -301,7 +302,7 @@ export default function AIDesignSecurityShowcase() {
           </div>
 
           {/* Dynamic Graphical Visual Container */}
-          <div className="relative flex h-56 w-full items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#090D11]">
+          <div className="relative flex min-h-[224px] sm:h-56 w-full items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#090D11]">
             <div
               className="pointer-events-none absolute -top-24 left-1/2 h-64 w-96 -translate-x-1/2 rounded-full opacity-25 blur-3xl transition-colors duration-700"
               style={{ background: activeData.dotColor }}
@@ -322,26 +323,26 @@ export default function AIDesignSecurityShowcase() {
                 </circle>
               </svg>
 
-              <div className="relative z-10 flex w-full max-w-lg items-center justify-between">
-                <div className="float-gfx rounded-xl border border-emerald-400/40 bg-[#151C24] px-3.5 py-2.5 shadow-lg">
-                  <div className="font-mono text-[10px] text-[#00D084]">WEBHOOK</div>
-                  <div className="text-xs font-semibold text-white">Event Trigger</div>
+              <div className="relative z-10 flex w-full max-w-lg items-center justify-between gap-1.5 sm:gap-3">
+                <div className="float-gfx rounded-xl border border-emerald-400/40 bg-[#151C24] px-2.5 py-2 sm:px-3.5 sm:py-2.5 shadow-lg">
+                  <div className="font-mono text-[9px] sm:text-[10px] text-[#00D084]">WEBHOOK</div>
+                  <div className="text-[11px] sm:text-xs font-semibold text-white">Event Trigger</div>
                 </div>
 
-                <div className="flex flex-col gap-8">
-                  <div className="rounded-xl border border-emerald-400/40 bg-[#151C24] px-4 py-2 shadow-lg">
-                    <div className="font-mono text-[10px] text-[#00D084]">OPENAI / LLM</div>
-                    <div className="text-xs font-semibold text-white">Reasoning Core</div>
+                <div className="flex flex-col gap-5 sm:gap-8">
+                  <div className="rounded-xl border border-emerald-400/40 bg-[#151C24] px-2.5 py-1.5 sm:px-4 sm:py-2 shadow-lg">
+                    <div className="font-mono text-[9px] sm:text-[10px] text-[#00D084]">OPENAI / LLM</div>
+                    <div className="text-[11px] sm:text-xs font-semibold text-white">Reasoning Core</div>
                   </div>
-                  <div className="rounded-xl border border-sky-400/40 bg-[#151C24] px-4 py-2 shadow-lg">
-                    <div className="font-mono text-[10px] text-[#38BDF8]">n8n / PYTHON</div>
-                    <div className="text-xs font-semibold text-white">Workflow Router</div>
+                  <div className="rounded-xl border border-sky-400/40 bg-[#151C24] px-2.5 py-1.5 sm:px-4 sm:py-2 shadow-lg">
+                    <div className="font-mono text-[9px] sm:text-[10px] text-[#38BDF8]">n8n / PYTHON</div>
+                    <div className="text-[11px] sm:text-xs font-semibold text-white">Workflow Router</div>
                   </div>
                 </div>
 
-                <div className="float-gfx rounded-xl border border-white/20 bg-[#151C24] px-3.5 py-2.5 shadow-lg" style={{ animationDelay: '0.4s' }}>
-                  <div className="font-mono text-[10px] text-slate-400">OUTPUT</div>
-                  <div className="text-xs font-semibold text-[#00D084]">Automated API</div>
+                <div className="float-gfx rounded-xl border border-white/20 bg-[#151C24] px-2.5 py-2 sm:px-3.5 sm:py-2.5 shadow-lg" style={{ animationDelay: '0.4s' }}>
+                  <div className="font-mono text-[9px] sm:text-[10px] text-slate-400">OUTPUT</div>
+                  <div className="text-[11px] sm:text-xs font-semibold text-[#00D084]">Automated API</div>
                 </div>
               </div>
             </div>
@@ -356,7 +357,7 @@ export default function AIDesignSecurityShowcase() {
                 }}
               />
 
-              <div className="relative z-10 flex w-full max-w-lg items-center justify-between gap-4">
+              <div className="relative z-10 flex flex-col sm:flex-row w-full max-w-lg items-stretch sm:items-center justify-between gap-3 sm:gap-4">
                 {/* Vector Bezier Card */}
                 <div className="float-gfx flex-1 rounded-xl border border-sky-400/40 bg-[#151C24] p-3.5 shadow-lg">
                   <div className="mb-2 flex items-center justify-between font-mono text-[10px] text-[#38BDF8]">
@@ -396,9 +397,9 @@ export default function AIDesignSecurityShowcase() {
 
             {/* Visual 3: Cybersecurity Network Radar */}
             <div className={`gfx-panel h-full w-full items-center justify-center p-4 ${getPanelClass('security')}`}>
-              <div className="relative z-10 flex w-full max-w-lg items-center justify-between gap-5">
+              <div className="relative z-10 flex flex-col sm:flex-row w-full max-w-lg items-center justify-between gap-3 sm:gap-5">
                 {/* Animated Radar */}
-                <div className="relative flex h-40 w-40 shrink-0 items-center justify-center rounded-full border border-amber-400/30 bg-amber-400/[0.03]">
+                <div className="relative flex h-28 w-28 sm:h-40 sm:w-40 shrink-0 items-center justify-center rounded-full border border-amber-400/30 bg-amber-400/[0.03]">
                   <div className="absolute h-28 w-28 rounded-full border border-amber-400/20" />
                   <div className="absolute h-14 w-14 rounded-full border border-amber-400/25" />
                   <div
@@ -463,6 +464,7 @@ export default function AIDesignSecurityShowcase() {
                         <button
                           key={`${item.name}-${item.role}`}
                           type="button"
+                          onClick={() => setHoveredTool({ name: item.name, role: item.role })}
                           onMouseEnter={() => setHoveredTool({ name: item.name, role: item.role })}
                           className="figma-comp tool-tile-enter"
                           style={{ animationDelay: `${delay}ms` }}
@@ -565,6 +567,12 @@ export default function AIDesignSecurityShowcase() {
           box-shadow: none;
           color: #ffffff;
           transform: translateX(6px);
+        }
+
+        @media (max-width: 639px) {
+          .pillar-tab.is-active {
+            transform: translateX(0);
+          }
         }
 
         .pillar-tab .tab-desc {

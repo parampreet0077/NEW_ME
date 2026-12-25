@@ -24,7 +24,7 @@ export function PortfolioFooter() {
     <footer
       id="footer"
       aria-label="Portfolio Footer"
-      className="w-full text-[#292438] select-none py-20 sm:py-28 md:py-32 px-6 sm:px-8 lg:px-12 relative overflow-hidden"
+      className="w-full text-[#292438] select-none py-16 sm:py-28 md:py-32 px-5 sm:px-8 lg:px-12 relative overflow-hidden"
       style={{
         background:
           'radial-gradient(680px 360px at 50% 38%, rgba(24, 36, 58, 0.045), transparent 72%), radial-gradient(760px 420px at 80% 75%, rgba(220, 235, 255, 0.45), transparent 72%), linear-gradient(180deg, #F8FAFF 0%, #EAE7FF 30%, #DCDFFF 100%)',
@@ -161,7 +161,7 @@ export function PortfolioFooter() {
           <button
             type="button"
             onClick={handleBackToTop}
-            className="group inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.2em] text-[#817795] hover:text-[#6551B5] transition-colors duration-200 cursor-pointer focus:outline-none"
+            className="group inline-flex items-center gap-2 min-h-[44px] px-2 text-xs font-mono uppercase tracking-[0.2em] text-[#817795] hover:text-[#6551B5] transition-colors duration-200 cursor-pointer focus:outline-none"
             aria-label="Back to top of page"
           >
             <span>BACK TO TOP</span>

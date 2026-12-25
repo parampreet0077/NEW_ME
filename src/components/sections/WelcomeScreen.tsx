@@ -91,7 +91,7 @@ export function WelcomeScreen({
   return (
     <section
       aria-label="Welcome screen"
-      className="welcome-section relative w-full h-screen min-h-[580px] flex items-center justify-center bg-[#aaa] px-6 select-none overflow-hidden"
+      className="welcome-section relative w-full h-[100svh] sm:h-screen min-h-[520px] flex items-center justify-center bg-[#aaa] px-6 select-none overflow-hidden"
     >
       <button
         type="button"

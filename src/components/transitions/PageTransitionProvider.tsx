@@ -196,6 +196,7 @@ export function PageTransitionProvider({
           left: 0;
           width: 100%;
           height: 50.5vh;
+          height: 50.5dvh;
           background-color: #faf9f6;
           will-change: transform;
         }

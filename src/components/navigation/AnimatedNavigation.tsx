@@ -206,7 +206,7 @@ export default function AnimatedNavigation() {
           display: flex;
           align-items: center;
           justify-content: flex-end;
-          padding: 22px 24px;
+          padding: max(16px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) 16px 20px;
           pointer-events: none;
         }
 
@@ -292,6 +292,7 @@ export default function AnimatedNavigation() {
           inset: 0;
           width: 100vw;
           height: 100vh;
+          height: 100dvh;
           z-index: 90;
           pointer-events: none;
           visibility: hidden;
@@ -309,6 +310,7 @@ export default function AnimatedNavigation() {
           left: 0;
           width: 100%;
           height: 50.5vh;
+          height: 50.5dvh;
           background-color: #FAF9F6;
           will-change: transform;
         }
@@ -346,7 +348,7 @@ export default function AnimatedNavigation() {
           display: flex;
           align-items: center;
           justify-content: center;
-          padding: 80px 24px 40px 24px;
+          padding: 72px 20px 32px 20px;
           box-sizing: border-box;
           overflow-y: auto;
           -webkit-overflow-scrolling: touch;
@@ -536,7 +538,8 @@ export default function AnimatedNavigation() {
           padding: 4px 0;
           margin: 0;
           font-family: var(--font-sans-inter), -apple-system, BlinkMacSystemFont, sans-serif;
-          font-size: 25px;
+          font-size: clamp(21px, 6.2vw, 25px);
+          min-height: 44px;
           font-weight: 600;
           letter-spacing: -0.02em;
           color: #777777;
@@ -664,7 +667,7 @@ export default function AnimatedNavigation() {
         .editorial-word {
           display: block;
           font-family: var(--font-serif-cormorant), 'Cormorant Garamond', Georgia, serif;
-          font-size: 52px;
+          font-size: clamp(36px, 12.5vw, 52px);
           font-weight: 300;
           letter-spacing: 0.04em;
           text-transform: uppercase;

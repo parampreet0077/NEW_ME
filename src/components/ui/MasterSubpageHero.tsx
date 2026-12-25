@@ -39,7 +39,7 @@ export function MasterSubpageHero({
   };
 
   return (
-    <section className="relative w-full h-screen min-h-[580px] max-h-[1000px] editorial-canvas flex flex-col justify-between px-6 sm:px-8 md:px-14 py-8 sm:py-10 overflow-hidden select-none">
+    <section className="relative w-full h-[100svh] sm:h-screen min-h-[520px] max-h-[1000px] editorial-canvas flex flex-col justify-between px-5 sm:px-8 md:px-14 py-6 sm:py-10 overflow-hidden select-none">
       {/* Classic Architectural Hero Background (Warm Travertine Curve) */}
       <svg
         viewBox="0 0 1440 420"
@@ -93,7 +93,7 @@ export function MasterSubpageHero({
       <header className="enter-header relative z-20 w-full max-w-6xl mx-auto flex items-center justify-between">
         <Link
           href={backHref}
-          className={`${splineMono.className} home-link relative group inline-flex items-center gap-2.5 py-1 text-[15.4px] font-medium tracking-[0.22em] uppercase text-slate-800 hover:text-slate-950 transition-colors`}
+          className={`${splineMono.className} home-link relative group inline-flex items-center gap-2.5 min-h-[44px] py-2 text-[13.5px] sm:text-[15.4px] font-medium tracking-[0.22em] uppercase text-slate-800 hover:text-slate-950 transition-colors`}
         >
           <span className="inline-block transition-transform duration-200 group-hover:-translate-x-1">
             ←
@@ -107,9 +107,9 @@ export function MasterSubpageHero({
       <div className="relative z-10 w-full max-w-5xl mx-auto flex flex-col items-center text-center my-auto py-4">
         <div className="inline-flex flex-col items-start max-w-full">
           {/* Upper Tier: Italicized Prefix + Editorial Hairline */}
-          <div className="flex items-center gap-4 mb-1.5 pl-1">
+          <div className="flex items-center gap-3 sm:gap-4 mb-1.5 pl-1">
             <span
-              className={`${playfair.className} italic font-medium text-slate-700 tracking-[0.26em] text-[28px] sm:text-[33.6px] md:text-[42px] leading-none uppercase`}
+              className={`${playfair.className} italic font-medium text-slate-700 tracking-[0.18em] sm:tracking-[0.26em] text-[clamp(18px,5.5vw,28px)] sm:text-[33.6px] md:text-[42px] leading-none uppercase`}
               aria-label={prefix}
             >
               {prefix.split('').map((ch, idx) =>
@@ -132,7 +132,7 @@ export function MasterSubpageHero({
 
           {/* Lower Tier: Monumental Playfair Display */}
           <h1
-            className={`${playfair.className} font-bold tracking-[0.04em] sm:tracking-[0.06em] leading-[1.02] text-[50.4px] sm:text-[84px] md:text-[100.8px] lg:text-[134.4px] uppercase mb-5 text-left break-words max-w-full`}
+            className={`${playfair.className} font-bold tracking-[0.02em] sm:tracking-[0.06em] leading-[1.04] sm:leading-[1.02] text-[clamp(28px,9vw,50.4px)] sm:text-[84px] md:text-[100.8px] lg:text-[134.4px] uppercase mb-4 sm:mb-5 text-left break-words max-w-full`}
             aria-label={title}
           >
             {title.split('').map((ch, idx) =>
@@ -155,7 +155,7 @@ export function MasterSubpageHero({
         {/* Subtitle */}
         {subtitle && (
           <p
-            className={`${splineMono.className} enter-subtitle text-[16.8px] sm:text-[19.6px] md:text-[22.4px] font-medium tracking-[0.26em] sm:tracking-[0.32em] uppercase text-slate-700 max-w-3xl`}
+            className={`${splineMono.className} enter-subtitle text-[clamp(11.5px,3.5vw,16.8px)] sm:text-[19.6px] md:text-[22.4px] font-medium tracking-[0.16em] sm:tracking-[0.32em] uppercase text-slate-700 max-w-3xl px-2`}
           >
             {subtitle}
           </p>
@@ -168,7 +168,7 @@ export function MasterSubpageHero({
           <button
             type="button"
             onClick={handleScrollExplore}
-            className="scroll-cue group inline-flex flex-col items-center gap-3 cursor-pointer focus:outline-none"
+            className="scroll-cue group inline-flex flex-col items-center gap-3 min-h-[44px] justify-center cursor-pointer focus:outline-none"
           >
             <span className="scroll-hairline block" />
             <span

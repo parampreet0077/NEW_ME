@@ -83,7 +83,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
         {/* Project Description, Tech Stack & Key Features */}
         <section
           aria-labelledby="case-study-status"
-          className="rounded-2xl border border-neutral-200/90 bg-[#FBFBFB] p-8 sm:p-10 space-y-6"
+          className="rounded-2xl border border-neutral-200/90 bg-[#FBFBFB] p-5 sm:p-8 md:p-10 space-y-6"
         >
           <div className="flex items-center gap-2.5 text-[#111111]">
             <Sparkles className="w-5 h-5 text-[#1E60FF]" />

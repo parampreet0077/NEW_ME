@@ -327,7 +327,10 @@ export function DemoOne3DMonogram() {
       const width = stage.clientWidth;
       const height = stage.clientHeight;
       if (width === 0 || height === 0) return;
-      camera.aspect = width / height;
+      const aspect = width / height;
+      camera.aspect = aspect;
+      // Pull camera back on narrow portrait viewports so full 3D "PS" monogram stays unclipped
+      camera.position.z = aspect < 1 ? Math.min(27, 14.6 / Math.max(aspect, 0.54)) : 14.6;
       camera.updateProjectionMatrix();
       renderer.setSize(width, height, false);
     };
@@ -515,7 +518,7 @@ export function DemoOne3DMonogram() {
         }}
       />
 
-      <div className="relative z-10 w-full px-6 sm:px-10 lg:px-14 pt-8 sm:pt-10 flex items-center justify-between border-b border-[#18243A]/10 pb-4">
+      <div className="relative z-10 w-full px-5 sm:px-10 lg:px-14 pt-6 sm:pt-10 flex flex-wrap items-center justify-between gap-2 border-b border-[#18243A]/10 pb-4">
         <div className="flex items-center gap-3">
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#1D4ED8]">
             01
@@ -524,15 +527,15 @@ export function DemoOne3DMonogram() {
             Demo One
           </h2>
         </div>
-        <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#434655]">
-          Interactive 3D · Click Sculpture
+        <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#434655]">
+          Interactive 3D · Tap Sculpture
         </span>
       </div>
 
       <div
         ref={stageRef}
         aria-label="3D PS Monogram Sculpture"
-        className="relative z-10 w-full h-[540px] sm:h-[640px] lg:h-[760px] cursor-pointer"
+        className="relative z-10 w-full h-[380px] sm:h-[580px] lg:h-[760px] cursor-pointer"
       >
         <canvas ref={canvasRef} className="w-full h-full block" />
       </div>

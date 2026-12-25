@@ -154,6 +154,11 @@ export function ContinuousCertificatesShowcase() {
 
   // Velocity-Interpolated Infinite Marquee (Right -> Left)
   useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return;
+
     lastTimeRef.current = performance.now();
 
     const tick = (now: number) => {
@@ -328,7 +333,7 @@ export function ContinuousCertificatesShowcase() {
             if (e.target === e.currentTarget) setSelectedCert(null);
           }}
         >
-          <div className="relative w-full max-w-3xl rounded-xl border border-slate-200 bg-white p-5 shadow-2xl">
+          <div className="relative w-full max-w-3xl rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-2xl">
             <div className="mb-3 flex items-start justify-between gap-4 border-b border-slate-100 pb-3">
               <div>
                 <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#2563EB]">
@@ -344,7 +349,7 @@ export function ContinuousCertificatesShowcase() {
               <button
                 type="button"
                 onClick={() => setSelectedCert(null)}
-                className="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 font-mono text-[11px] text-slate-600 hover:bg-slate-50 transition-colors"
+                className="cursor-pointer rounded-md border border-slate-200 px-3 py-2 font-mono text-[11px] text-slate-600 hover:bg-slate-50 transition-colors shrink-0"
               >
                 Close (Esc)
               </button>
@@ -366,7 +371,7 @@ export function ContinuousCertificatesShowcase() {
               />
             </div>
 
-            <div className="mt-3 flex items-center justify-between font-mono text-[11px] text-slate-500">
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] text-slate-500">
               <span>{selectedCert.issuer}</span>
               <span>{selectedCert.credential}</span>
             </div>
@@ -572,7 +577,7 @@ export function ContinuousCertificatesShowcase() {
           justify-content: center;
           background: rgba(248, 250, 252, 0.88);
           backdrop-filter: blur(8px);
-          padding: 1.5rem;
+          padding: 1rem;
           animation: lbFadeIn 0.25s ease-out;
         }
 

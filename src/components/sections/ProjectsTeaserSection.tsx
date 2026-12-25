@@ -71,7 +71,7 @@ export function ProjectsTeaserSection() {
       ref={sectionRef}
       id="projects-teaser"
       aria-label="Projects Section Navigation"
-      className="relative w-full h-screen min-h-[580px] max-h-[1000px] flex items-center justify-center px-6 select-none overflow-hidden"
+      className="relative w-full h-[100svh] sm:h-screen min-h-[520px] max-h-[1000px] flex items-center justify-center px-5 sm:px-6 select-none overflow-hidden"
       style={{
         background:
           'radial-gradient(720px 420px at 80% 25%, rgba(220, 235, 255, 0.55), transparent 72%), radial-gradient(640px 380px at 18% 78%, rgba(234, 231, 255, 0.55), transparent 72%), linear-gradient(180deg, #FAF8F4 0%, #F8FAFF 26%, #E5F0FF 68%, #EAE7FF 100%)',
@@ -84,9 +84,9 @@ export function ProjectsTeaserSection() {
       >
         {/* Main Heading: PROJECTS */}
         <h2
-          className={`font-serif text-[#111111] font-light tracking-[0.14em] sm:tracking-[0.18em] md:tracking-[0.24em] text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[11rem] leading-none uppercase transition-all duration-1000 ease-out transform ${
+          className={`font-serif text-[#111111] font-light tracking-[0.12em] sm:tracking-[0.18em] md:tracking-[0.24em] text-[clamp(2.35rem,13vw,3.5rem)] sm:text-7xl md:text-8xl lg:text-9xl xl:text-[11rem] leading-none uppercase transition-all duration-1000 ease-out transform ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-          } group-hover:tracking-[0.18em] sm:group-hover:tracking-[0.24em] md:group-hover:tracking-[0.30em] group-hover:-translate-y-1 group-hover:text-black`}
+          } group-hover:tracking-[0.16em] sm:group-hover:tracking-[0.24em] md:group-hover:tracking-[0.30em] group-hover:-translate-y-1 group-hover:text-black`}
         >
           PROJECTS
         </h2>

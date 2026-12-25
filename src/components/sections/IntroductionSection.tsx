@@ -191,7 +191,7 @@ export function IntroductionSection({
               ref={(el) => {
                 artRefs.current[0] = el;
               }}
-              className="art-layer my-3.5 flex flex-1 items-stretch gap-4 overflow-hidden"
+              className="art-layer my-3.5 flex flex-col md:flex-row flex-1 items-stretch gap-3 md:gap-4 overflow-visible md:overflow-hidden"
             >
               {/* Monochrome System Architecture Specimen */}
               <div className="card-visual relative flex flex-col justify-between rounded-xl border border-slate-300/90 bg-[#F8FAFC] p-3.5">
@@ -296,7 +296,7 @@ export function IntroductionSection({
               ref={(el) => {
                 artRefs.current[1] = el;
               }}
-              className="art-layer my-3.5 flex flex-1 items-stretch gap-4 overflow-hidden"
+              className="art-layer my-3.5 flex flex-col md:flex-row flex-1 items-stretch gap-3 md:gap-4 overflow-visible md:overflow-hidden"
             >
               {/* Swiss Editorial Typography & Grid Specimen */}
               <div className="card-visual relative flex flex-col justify-between rounded-xl border border-slate-300/90 bg-[#F8FAFC] p-3.5">
@@ -409,7 +409,7 @@ export function IntroductionSection({
               ref={(el) => {
                 artRefs.current[2] = el;
               }}
-              className="art-layer my-3.5 flex flex-1 items-stretch gap-4 overflow-hidden"
+              className="art-layer my-3.5 flex flex-col md:flex-row flex-1 items-stretch gap-3 md:gap-4 overflow-visible md:overflow-hidden"
             >
               {/* Monochrome Logic & Workflow Pipeline Specimen */}
               <div className="card-visual relative flex flex-col justify-between rounded-xl border border-slate-300/90 bg-[#F8FAFC] p-3.5">

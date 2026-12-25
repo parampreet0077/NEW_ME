@@ -15,18 +15,18 @@ export default function CertificatesPage() {
   return (
     <div className="w-full min-h-screen bg-white text-[#111111] selection:bg-neutral-200 selection:text-black">
       {/* ================= PAGE INTRODUCTION ================= */}
-      <section className="relative w-full h-[55vh] min-h-[420px] flex flex-col items-center justify-center text-center px-6">
-        <div className="absolute top-8 left-24 sm:top-12 sm:left-28">
+      <section className="relative w-full h-[50svh] sm:h-[55vh] min-h-[360px] sm:min-h-[420px] flex flex-col items-center justify-center text-center px-5 sm:px-6">
+        <div className="absolute top-6 left-5 sm:top-12 sm:left-10">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#666666] hover:text-[#111111] transition-colors group"
+            className="inline-flex items-center gap-2 min-h-[44px] py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#666666] hover:text-[#111111] transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             <span>Home</span>
           </Link>
         </div>
 
-        <h1 className="font-serif text-[#111111] font-light tracking-[0.12em] sm:tracking-[0.16em] md:tracking-[0.2em] text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-none uppercase animate-fade-in">
+        <h1 className="font-serif text-[#111111] font-light tracking-[0.1em] sm:tracking-[0.16em] md:tracking-[0.2em] text-[clamp(2rem,10vw,3.25rem)] sm:text-6xl md:text-7xl lg:text-8xl leading-none uppercase animate-fade-in">
           CERTIFICATES
         </h1>
 

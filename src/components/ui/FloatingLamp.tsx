@@ -426,8 +426,8 @@ export default function FloatingLamp() {
         @media (max-width: 640px) {
           .floating-lamp,
           .container {
-            left: 48px;
-            top: 18px;
+            left: 24px;
+            top: max(16px, env(safe-area-inset-top));
             width: 60px;
           }
 
@@ -443,8 +443,9 @@ export default function FloatingLamp() {
 
           .identity-button,
           .identityButton {
-            font-size: 7px;
+            font-size: 7.5px;
             letter-spacing: 0.7px;
+            min-height: 32px;
           }
 
           .email {

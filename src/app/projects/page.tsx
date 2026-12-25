@@ -19,7 +19,7 @@ export default function ProjectsPage() {
       <ProjectsEditorialHero />
 
       {/* ================= PROJECT SHOWCASE LAYOUT ================= */}
-      <section className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 py-20 sm:py-28 divide-y divide-[#0B1120]/10">
+      <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-24 md:py-28 divide-y divide-[#0B1120]/10">
         {projectsData.map((project, index) => {
           const projectNumber = String(index + 1).padStart(2, '0');
           const isReversed = index % 2 === 1;
@@ -27,7 +27,7 @@ export default function ProjectsPage() {
           return (
             <article
               key={project.id}
-              className="py-16 sm:py-24 first:pt-4 last:pb-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center group"
+              className="py-12 sm:py-20 lg:py-24 first:pt-4 last:pb-12 grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-14 items-center group"
             >
               {/* Visual Preview Frame */}
               <div
